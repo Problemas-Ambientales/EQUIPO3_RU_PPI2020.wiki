@@ -1,0 +1,1 @@
+Las  personas no tienen  un buen conocimiento acerca de cómo sus acciones diarias afectan el medio ambiente; por ejemplo, tirar una botella plástica en el bosque, arrojar basuras a la calle, tener un vehículo que no cumpla con las normas de la técnica mecánicas, hacer uso indebido del agua en sus hogares, trabajo y colegio, no hacer reciclaje de forma correcta.

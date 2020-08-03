@@ -1,1 +1,1 @@
-<a href="https://ibb.co/fDdGtzB"><img src="https://i.ibb.co/1zGJKth/Whats-App-Image-2020-08-02-at-19-58-03.jpg" alt="Whats-App-Image-2020-08-02-at-19-58-03" border="0"></a>
+<a href="https://ibb.co/r7b4xBS"><img src="https://i.ibb.co/SsQRtk8/Whats-App-Image-2020-08-02-at-20-58-32.jpg" alt="Whats-App-Image-2020-08-02-at-20-58-32" border="0"></a>

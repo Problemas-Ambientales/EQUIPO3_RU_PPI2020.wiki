@@ -1,1 +1,1 @@
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/ZdjfCcp/image.png" alt="image" border="0"></a>
+<a href="https://ibb.co/wwTmJ3r"><img src="https://i.ibb.co/wwTmJ3r/image.png" alt="image" border="0"></a>
